@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Креативна сторінка</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
+    <style>
+        body {
+            background: #f8f9fa;
+        }
+
+        .sidebar-card {
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .sidebar-card:hover {
+            transform: translateY(-5px);
+        }
+
+        footer {
+            background: linear-gradient(90deg, #343a40, #212529);
+        }
+    </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#"><i class="bi bi-stars"></i> CreativeSite</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#"><i class="bi bi-house-fill"></i> Головна</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"><i class="bi bi-info-circle"></i> Про нас</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"><i class="bi bi-envelope"></i> Контакти</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"><i
+                                class="bi bi-grid"></i> Сервіси</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Сервіс 1</a></li>
+                            <li><a class="dropdown-item" href="#">Сервіс 2</a></li>
+                            <li><a class="dropdown-item" href="#">Сервіс 3</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <button class="btn btn-light"><i class="bi bi-box-arrow-in-right"></i> Увійти</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row g-4">
+            <aside class="col-md-3">
+                <div class="card sidebar-card shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="bi bi-people-fill display-5 text-primary"></i>
+                        <h5 class="card-title mt-2">Спільнота</h5>
+                        <p class="card-text small">Приєднуйтесь до нашої спільноти!</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary">Долучитися</a>
+                    </div>
+                </div>
+                <div class="card sidebar-card shadow-sm mt-3">
+                    <div class="card-body text-center">
+                        <i class="bi bi-lightbulb-fill display-5 text-warning"></i>
+                        <h5 class="card-title mt-2">Ідеї</h5>
+                        <p class="card-text small">Надсилайте свої пропозиції.</p>
+                        <a href="#" class="btn btn-sm btn-outline-warning">Запропонувати</a>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="col-md-9">
+                <div class="card shadow">
+                    <div class="card-header bg-primary text-white">
+                        <h4 class="mb-0"><i class="bi bi-person-plus-fill"></i> Реєстрація</h4>
+                    </div>
+                    <div class="card-body">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Ім'я</label>
+                                <input type="text" class="form-control" placeholder="Введіть ім'я" />
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" placeholder="Введіть email" />
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Пароль</label>
+                                <input type="password" class="form-control" placeholder="Введіть пароль" />
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Місто</label>
+                                <select class="form-select">
+                                    <option selected disabled>Оберіть місто</option>
+                                    <option>Київ</option>
+                                    <option>Львів</option>
+                                    <option>Одеса</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-success">
+                                <i class="bi bi-check2-circle"></i> Зареєструватися
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <footer class="text-white text-center py-4 mt-auto">
+        <p class="mb-1">&copy; 2025 CreativeSite. Усі права захищені.</p>
+        <div>
+            <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
